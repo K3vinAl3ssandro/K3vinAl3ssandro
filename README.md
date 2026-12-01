@@ -14,7 +14,6 @@
 
 <p align="center">
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=K3vinAl3ssandro&theme=github_dark" alt="General stats badge"/>
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=K3vinAl3ssandro&theme=github_dark" alt="Top languages by commit badge"/>
 </p>
 
 <h2 data-importer="text" align="center">Techs</h2>
